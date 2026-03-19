@@ -1,5 +1,5 @@
 ## Hello, I'm Daniel Landi
-- 🚀 Data Enthusiast | Python, SQL, Cloud | Building scalable data pipelines & insights.
+- Ciência de Dados | ETL & Machine Learning | Python & SQL
 - You can contact me at landi_daniel@hotmail.com or on https://www.linkedin.com/in/daniel-landi/
 
 <div style="display: inline_block"><br>
