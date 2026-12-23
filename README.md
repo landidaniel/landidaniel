@@ -6,9 +6,9 @@ Analista de Dados com experiência profissional em Python, SQL, ETL e Power BI, 
 
 ### 🛠️ Tecnologias
 
-**Dados:** Python · SQL · Pandas · Databricks · Spark SQL · Unity Catalog · Apache Airflow · Power BI
-**Machine Learning:** Scikit-learn · PyTorch · MLflow · DVC · Pandera · Evidently AI
-**MLOps e Cloud:** Docker · Kubernetes · GitHub Actions · FastAPI · AWS (Lambda, ECR, ECS)
+- **Dados:** Python · SQL · Pandas · Databricks · Spark SQL · Unity Catalog · Apache Airflow · Power BI
+- **Machine Learning:** Scikit-learn · PyTorch · MLflow · DVC · Pandera · Evidently AI
+- **MLOps e Cloud:** Docker · Kubernetes · GitHub Actions · FastAPI · AWS (Lambda, ECR, ECS)
 
 ### 🚀 Projetos em destaque
 
