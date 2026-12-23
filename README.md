@@ -14,7 +14,7 @@ Analista de Dados com experiência profissional em Python, SQL, ETL e Power BI, 
 
 | Projeto | O que tem |
 |---|---|
-| [Pipeline Medalhão e Dashboard AI/BI no Databricks](https://github.com/landidaniel/databricks_claude_code_ao_vivo) | Bronze, silver e gold com Lakeflow Declarative Pipelines, expectations de qualidade, análise de sentimento com AI Functions, dashboard AI/BI e ambientes dev/prod com Asset Bundles e CI/CD |
+| [Pipeline Medalhão e Dashboard AI/BI no Databricks](https://github.com/landidaniel/databricks_claude_code) | Bronze, silver e gold com Lakeflow Declarative Pipelines, expectations de qualidade, análise de sentimento com AI Functions, dashboard AI/BI e ambientes dev/prod com Asset Bundles e CI/CD |
 | [Observabilidade de Modelos de Crédito](https://github.com/9MLET-GP14/credit-risk-classifier) | Projeto em grupo (FIAP): contratos de dados com Pandera, simulação de Data Drift e Concept Drift com Evidently AI, MLflow e auditoria de vieses |
 | [Sistema de Recomendação](https://github.com/9MLET-GP14/retailrocket-recsys) | Projeto em grupo (FIAP): recomendação end-to-end com PyTorch, MLflow, DVC, Docker e GitHub Actions |
 | [CI/CD para Machine Learning](https://github.com/landidaniel/Integracao-ci-cd) | Testes, treino, comparação Champion vs Challenger, imagens Docker, Kubernetes e AWS via OIDC |
