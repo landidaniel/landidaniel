@@ -20,3 +20,6 @@ Analista de Dados com experiência profissional em Python, SQL, ETL e Power BI, 
 | [CI/CD para Machine Learning](https://github.com/landidaniel/Integracao-ci-cd) | Testes, treino, comparação Champion vs Challenger, imagens Docker, Kubernetes e AWS via OIDC |
 | [FIAP MLOps](https://github.com/landidaniel/fiap-mlops) | Ingestão, validação, treino, DVC, testes, CI/CD e deploy da API de inferência em Kubernetes |
 | [MNIST na AWS](https://github.com/landidaniel/mnist-model-deployment) | Modelo Scikit-learn servido via FastAPI, empacotado com Docker e implantado na AWS (ECR e ECS) |
+## Hello, I'm Daniel Landi
+- Analista de Dados | Machine Learning Engineering (FIAP) | Python, SQL, Databricks, MLOps e CI/CD
+- You can contact me at landi_daniel@hotmail.com or on https://www.linkedin.com/in/daniel-landi/
