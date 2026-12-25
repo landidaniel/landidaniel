@@ -14,7 +14,7 @@ Analista de Dados com experiência profissional em Python, SQL, ETL e Power BI, 
 
 | Projeto | O que tem |
 |---|---|
-| ⭐ [Fila de vendas: para quem ligar nesta semana?](https://github.com/landidaniel/fila-de-vendas) | Projeto de ponta a ponta no Databricks com 1 milhão de vendas reais: pipeline em PySpark, modelo no MLflow testado em 12 semanas (81 compradores em 200 clientes, contra 72 da melhor regra simples e 14 sem critério), dashboard AI/BI, chat com Genie e testes automáticos |
+| [Fila de vendas: para quem ligar nesta semana?](https://github.com/landidaniel/fila-de-vendas) | Projeto de ponta a ponta no Databricks com 1 milhão de vendas reais: pipeline em PySpark, modelo no MLflow testado em 12 semanas (81 compradores em 200 clientes, contra 72 da melhor regra simples e 14 sem critério), dashboard AI/BI, chat com Genie e testes automáticos |
 | [Pipeline Medalhão e Dashboard AI/BI no Databricks](https://github.com/landidaniel/databricks_claude_code) | Bronze, silver e gold com Lakeflow Declarative Pipelines, expectations de qualidade, análise de sentimento com AI Functions, dashboard AI/BI e ambientes dev/prod com Asset Bundles e CI/CD |
 | [Observabilidade de Modelos de Crédito](https://github.com/9MLET-GP14/credit-risk-classifier) | Projeto em grupo (FIAP): contratos de dados com Pandera, simulação de Data Drift e Concept Drift com Evidently AI, MLflow e auditoria de vieses |
 | [Sistema de Recomendação](https://github.com/9MLET-GP14/retailrocket-recsys) | Projeto em grupo (FIAP): recomendação end-to-end com PyTorch, MLflow, DVC, Docker e GitHub Actions |
